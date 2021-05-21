@@ -1,4 +1,4 @@
-**Step 1. Login as root on wsl **
+**Step 1. Login as root on wsl**
 
 **Step 2. Create file with the below lines and make it executable.**
 
