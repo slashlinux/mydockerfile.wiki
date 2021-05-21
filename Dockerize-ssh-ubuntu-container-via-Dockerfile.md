@@ -20,13 +20,13 @@ echo "RUN apt-get -y update " >> /root/docker-test/Dockerfile
 echo "RUN apt-get -y install python3.8 " >> /root/docker-test/Dockerfile 
 echo "RUN ln -sf /usr/bin/python3 /usr/bin/python " >> /root/docker-test/Dockerfile 
 echo "RUN apt-get -y install nano " >> /root/docker-test/Dockerfile 
-echo "RUN useradd -rm -d /home/ubuntu -s /bin/bash -g root -G sudo -u 1000 petrisor " >> /root/docker-test/Dockerfile 
-echo "RUN usermod -aG sudo petrisor " >> /root/docker-test/Dockerfile 
+echo "RUN useradd -rm -d /home/ubuntu -s /bin/bash -g root -G sudo -u 1000 anca " >> /root/docker-test/Dockerfile 
+echo "RUN usermod -aG sudo anca " >> /root/docker-test/Dockerfile 
 echo "RUN sed -i 's/#PermitRootLogin prohibit-password/PermitRootLogin yes/g' /etc/ssh/sshd_config " >> /root/docker-test/Dockerfile 
 echo "RUN sed -i 's/UsePAM yes/UsePAM no/g' /etc/ssh/sshd_config " >> /root/docker-test/Dockerfile 
 echo "RUN /etc/init.d/ssh start " >> /root/docker-test/Dockerfile 
 echo "RUN /etc/init.d/ssh restart " >> /root/docker-test/Dockerfile 
-echo "RUN  echo 'petrisor:123' | chpasswd " >> /root/docker-test/Dockerfile 
+echo "RUN  echo 'anca:123' | chpasswd " >> /root/docker-test/Dockerfile 
 echo "RUN  echo 'root:123' | chpasswd " >> /root/docker-test/Dockerfile 
 echo "EXPOSE 22 " >> /root/docker-test/Dockerfile 
 echo "CMD ["/usr/sbin/sshd","-D"] " >> /root/docker-test/Dockerfile 
