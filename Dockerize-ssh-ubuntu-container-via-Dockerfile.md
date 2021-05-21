@@ -34,6 +34,10 @@ cd /root/docker-test
 docker build -t anca_image .
 docker images | grep anca
 docker run -it -d -p 2222:22 --name ansible_server anca_image /bin/sh
+docker run -it -d -p 2223:22 --name ansible_client1 anca_image /bin/sh
+docker run -it -d -p 2224:22 --name ansible_client2 anca_image /bin/sh
+docker run -it -d -p 2225:22 --name ansible_client3 anca_image /bin/sh
+docker run -it -d -p 2226:22 --name ansible_client4 anca_image /bin/sh
 docker exec ansible_server service ssh start
 docker ps  | grep ansible
 </pre>
